@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yanis Khelifa · Motion and Video Portfolio</title>
+<meta name="description" content="Ad, promo and motion-graphics videos made with AI agents built on Claude Code.">
+<style>
+  :root { --bg:#0d0f14; --card:#161a22; --line:#262c38; --text:#e9ecf2; --muted:#9aa3b2; --accent:#f5c400; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system, "Segoe UI", Inter, Arial, sans-serif; line-height:1.5; }
+  .wrap { max-width:1180px; margin:0 auto; padding:56px 24px 72px; }
+  header h1 { font-size:clamp(28px,4vw,44px); margin:0 0 8px; letter-spacing:-0.5px; }
+  header p { color:var(--muted); max-width:760px; margin:0 0 18px; font-size:17px; }
+  .links a { color:var(--text); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:7px 14px; margin:0 8px 8px 0; display:inline-block; font-size:14px; }
+  .links a:hover { border-color:var(--accent); }
+  .how { display:flex; flex-wrap:wrap; gap:8px; margin:22px 0 0; }
+  .how span { font-size:13px; color:var(--muted); background:var(--card); border:1px solid var(--line); border-radius:8px; padding:6px 10px; }
+  h2 { font-size:22px; margin:56px 0 4px; }
+  h2 + p { color:var(--muted); margin:0 0 20px; }
+  .grid { display:grid; gap:18px; }
+  .vertical { grid-template-columns:repeat(auto-fill, minmax(220px,1fr)); }
+  .wide { grid-template-columns:repeat(auto-fill, minmax(340px,1fr)); }
+  figure { margin:0; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  video { width:100%; display:block; background:#000; }
+  .vertical video { aspect-ratio:9/16; object-fit:cover; }
+  .wide video { aspect-ratio:16/9; object-fit:cover; }
+  figcaption { padding:12px 14px 14px; }
+  figcaption b { display:block; font-size:15px; }
+  figcaption span { color:var(--muted); font-size:13px; }
+  footer { color:var(--muted); font-size:13px; margin-top:64px; border-top:1px solid var(--line); padding-top:20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Yanis Khelifa · Motion and Video</h1>
+    <p>Ads, promos, short-form videos and animated explainers. I make them with a team of AI agents I built on Claude Code: they write the script, build the animation in code, add the AI voiceover, music and captions, and check the final edit frame by frame.</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/yanis-khelifa">LinkedIn</a>
+      <a href="https://github.com/yaniskhelifa75-stack">GitHub</a>
+      <a href="https://github.com/yaniskhelifa75-stack/world-tracker">World Tracker</a>
+      <a href="https://github.com/yaniskhelifa75-stack/pulse">Pulse</a>
+    </div>
+    <div class="how"><span>Claude Code agents</span><span>Remotion</span><span>Blender</span><span>Python</span><span>AI voiceover (ElevenLabs)</span><span>FFmpeg</span><span>Photoshop</span></div>
+  </header>
+
+  <h2>Villarreal CF Academy Algeria: ad campaign</h2>
+  <p>Launch ads I made as the academy's marketing and social media lead. The account grew to 30K followers in its first month.</p>
+  <div class="grid vertical">
+    <figure><video src="videos/villarreal-reel.mp4" poster="posters/villarreal-reel.jpg" controls preload="none" playsinline></video><figcaption><b>Academy launch reel</b><span>30-second Instagram reel</span></figcaption></figure>
+    <figure><video src="videos/villarreal-instagram-walkthrough.mp4" poster="posters/villarreal-instagram-walkthrough.jpg" controls preload="none" playsinline></video><figcaption><b>Instagram walkthrough</b><span>Product-style tour of the academy page</span></figcaption></figure>
+    <figure><video src="videos/villarreal-campus-oran-drone.mp4" poster="posters/villarreal-campus-oran-drone.jpg" controls preload="none" playsinline></video><figcaption><b>Campus Oran launch</b><span>Motion ad, 9:16</span></figcaption></figure>
+  </div>
+
+  <h2>Short-form and promos</h2>
+  <p>Social videos and brand promos.</p>
+  <div class="grid vertical">
+    <figure><video src="videos/warren-buffett-short.mp4" poster="posters/warren-buffett-short.jpg" controls preload="none" playsinline></video><figcaption><b>Warren Buffett</b><span>60-second finance story</span></figcaption></figure>
+    <figure><video src="videos/nocturne-websites-reel.mp4" poster="posters/nocturne-websites-reel.jpg" controls preload="none" playsinline></video><figcaption><b>Nocturne: websites</b><span>3D promo reel with voiceover</span></figcaption></figure>
+  </div>
+
+  <h2>Animated explainers and documentaries</h2>
+  <p>The first minute of each long-form film. The full films run 12 to 20 minutes, animated in code and cut with archive footage.</p>
+  <div class="grid wide">
+    <figure><video src="videos/jupiter-explainer-excerpt.mp4" poster="posters/jupiter-explainer-excerpt.jpg" controls preload="none" playsinline></video><figcaption><b>What if you fell into Jupiter?</b><span>Science explainer, 12 min</span></figcaption></figure>
+    <figure><video src="videos/money-printing-explainer-excerpt.mp4" poster="posters/money-printing-explainer-excerpt.jpg" controls preload="none" playsinline></video><figcaption><b>Why can't countries just print more money?</b><span>Economics explainer, 12 min</span></figcaption></figure>
+    <figure><video src="videos/cuban-missile-crisis-excerpt.mp4" poster="posters/cuban-missile-crisis-excerpt.jpg" controls preload="none" playsinline></video><figcaption><b>The Cuban Missile Crisis</b><span>Evidence-board documentary, 18 min</span></figcaption></figure>
+    <figure><video src="videos/oil-embargo-1973-excerpt.mp4" poster="posters/oil-embargo-1973-excerpt.jpg" controls preload="none" playsinline></video><figcaption><b>The 1973 Oil Embargo</b><span>History and markets documentary, 20 min</span></figcaption></figure>
+    <figure><video src="videos/sarajevo-1914.mp4" poster="posters/sarajevo-1914.jpg" controls preload="none" playsinline></video><figcaption><b>Sarajevo, 1914</b><span>Short documentary, full film</span></figcaption></figure>
+    <figure><video src="videos/iou-stories-intro.mp4" poster="posters/iou-stories-intro.jpg" controls preload="none" playsinline></video><figcaption><b>IOU Stories</b><span>Animated channel intro</span></figcaption></figure>
+  </div>
+
+  <footer>Yanis Khelifa · London</footer>
+</div>
+</body>
+</html>
